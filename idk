@@ -367,7 +367,7 @@ UICorner_20.Parent = TextButton_17
 
 -- Scripts:
 
-local function FVCKBXQ_fake_script() -- Frame.border 
+local function ZMYAX_fake_script() -- Frame.border 
 	local script = Instance.new('LocalScript', Frame)
 
 	local TweenService = game:GetService("TweenService")
@@ -406,8 +406,8 @@ local function FVCKBXQ_fake_script() -- Frame.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(FVCKBXQ_fake_script)()
-local function QYSADA_fake_script() -- Frame.drag 
+coroutine.wrap(ZMYAX_fake_script)()
+local function REKHRJG_fake_script() -- Frame.drag 
 	local script = Instance.new('LocalScript', Frame)
 
 	local frame = script.Parent
@@ -469,8 +469,8 @@ local function QYSADA_fake_script() -- Frame.drag
 		end
 	end)
 end
-coroutine.wrap(QYSADA_fake_script)()
-local function IILW_fake_script() -- ScrollingFrame.border 
+coroutine.wrap(REKHRJG_fake_script)()
+local function YFJGLL_fake_script() -- ScrollingFrame.border 
 	local script = Instance.new('LocalScript', ScrollingFrame)
 
 	local TweenService = game:GetService("TweenService")
@@ -509,8 +509,8 @@ local function IILW_fake_script() -- ScrollingFrame.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(IILW_fake_script)()
-local function IUGD_fake_script() -- TextButton.border 
+coroutine.wrap(YFJGLL_fake_script)()
+local function QLRXQ_fake_script() -- TextButton.border 
 	local script = Instance.new('LocalScript', TextButton)
 
 	local TweenService = game:GetService("TweenService")
@@ -549,8 +549,8 @@ local function IUGD_fake_script() -- TextButton.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(IUGD_fake_script)()
-local function SWUV_fake_script() -- TextButton.LocalScript 
+coroutine.wrap(QLRXQ_fake_script)()
+local function YMKCHP_fake_script() -- TextButton.LocalScript 
 	local script = Instance.new('LocalScript', TextButton)
 
 	local flyButton = script.Parent
@@ -733,8 +733,8 @@ local function SWUV_fake_script() -- TextButton.LocalScript
 	end)
 	
 end
-coroutine.wrap(SWUV_fake_script)()
-local function VCAKPJ_fake_script() -- TextButton_2.border 
+coroutine.wrap(YMKCHP_fake_script)()
+local function OYMAMTU_fake_script() -- TextButton_2.border 
 	local script = Instance.new('LocalScript', TextButton_2)
 
 	local TweenService = game:GetService("TweenService")
@@ -773,8 +773,8 @@ local function VCAKPJ_fake_script() -- TextButton_2.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(VCAKPJ_fake_script)()
-local function XLYB_fake_script() -- TextButton_2.LocalScript 
+coroutine.wrap(OYMAMTU_fake_script)()
+local function YPOLVI_fake_script() -- TextButton_2.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_2)
 
 	local Players = game:GetService("Players")
@@ -806,8 +806,8 @@ local function XLYB_fake_script() -- TextButton_2.LocalScript
 	end)
 	
 end
-coroutine.wrap(XLYB_fake_script)()
-local function HDFRD_fake_script() -- TextButton_3.border 
+coroutine.wrap(YPOLVI_fake_script)()
+local function IZILAOP_fake_script() -- TextButton_3.border 
 	local script = Instance.new('LocalScript', TextButton_3)
 
 	local TweenService = game:GetService("TweenService")
@@ -846,8 +846,8 @@ local function HDFRD_fake_script() -- TextButton_3.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(HDFRD_fake_script)()
-local function AGRPLTK_fake_script() -- TextButton_3.LocalScript 
+coroutine.wrap(IZILAOP_fake_script)()
+local function YFNHLKF_fake_script() -- TextButton_3.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_3)
 
 	local Players = game:GetService("Players")
@@ -868,8 +868,8 @@ local function AGRPLTK_fake_script() -- TextButton_3.LocalScript
 	end)
 	
 end
-coroutine.wrap(AGRPLTK_fake_script)()
-local function DHPWVI_fake_script() -- TextButton_4.border 
+coroutine.wrap(YFNHLKF_fake_script)()
+local function HWZV_fake_script() -- TextButton_4.border 
 	local script = Instance.new('LocalScript', TextButton_4)
 
 	local TweenService = game:GetService("TweenService")
@@ -908,8 +908,8 @@ local function DHPWVI_fake_script() -- TextButton_4.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(DHPWVI_fake_script)()
-local function GYHE_fake_script() -- TextButton_4.LocalScript 
+coroutine.wrap(HWZV_fake_script)()
+local function CSAAOYY_fake_script() -- TextButton_4.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_4)
 
 	local Players = game:GetService("Players")
@@ -937,8 +937,8 @@ local function GYHE_fake_script() -- TextButton_4.LocalScript
 	end)
 	
 end
-coroutine.wrap(GYHE_fake_script)()
-local function AEKU_fake_script() -- TextButton_5.border 
+coroutine.wrap(CSAAOYY_fake_script)()
+local function EDAHLLT_fake_script() -- TextButton_5.border 
 	local script = Instance.new('LocalScript', TextButton_5)
 
 	local TweenService = game:GetService("TweenService")
@@ -977,8 +977,8 @@ local function AEKU_fake_script() -- TextButton_5.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(AEKU_fake_script)()
-local function EOYBL_fake_script() -- TextButton_5.LocalScript 
+coroutine.wrap(EDAHLLT_fake_script)()
+local function UNHUWX_fake_script() -- TextButton_5.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_5)
 
 	local Lighting = game:GetService("Lighting")
@@ -1006,8 +1006,8 @@ local function EOYBL_fake_script() -- TextButton_5.LocalScript
 	end)
 	
 end
-coroutine.wrap(EOYBL_fake_script)()
-local function NBDKUWM_fake_script() -- TextButton_6.border 
+coroutine.wrap(UNHUWX_fake_script)()
+local function KGYJNGY_fake_script() -- TextButton_6.border 
 	local script = Instance.new('LocalScript', TextButton_6)
 
 	local TweenService = game:GetService("TweenService")
@@ -1046,8 +1046,8 @@ local function NBDKUWM_fake_script() -- TextButton_6.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(NBDKUWM_fake_script)()
-local function IKCM_fake_script() -- TextButton_6.LocalScript 
+coroutine.wrap(KGYJNGY_fake_script)()
+local function PMKOQ_fake_script() -- TextButton_6.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_6)
 
 	local Players = game:GetService("Players")
@@ -1078,8 +1078,8 @@ local function IKCM_fake_script() -- TextButton_6.LocalScript
 	end)
 	
 end
-coroutine.wrap(IKCM_fake_script)()
-local function VMWYH_fake_script() -- TextButton_7.border 
+coroutine.wrap(PMKOQ_fake_script)()
+local function NVDWTWO_fake_script() -- TextButton_7.border 
 	local script = Instance.new('LocalScript', TextButton_7)
 
 	local TweenService = game:GetService("TweenService")
@@ -1118,8 +1118,8 @@ local function VMWYH_fake_script() -- TextButton_7.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(VMWYH_fake_script)()
-local function GXIPTU_fake_script() -- TextButton_7.LocalScript 
+coroutine.wrap(NVDWTWO_fake_script)()
+local function LPIJXRY_fake_script() -- TextButton_7.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_7)
 
 	local Players = game:GetService("Players")
@@ -1336,8 +1336,8 @@ local function GXIPTU_fake_script() -- TextButton_7.LocalScript
 	end)
 	
 end
-coroutine.wrap(GXIPTU_fake_script)()
-local function FMIWKGG_fake_script() -- TextButton_8.border 
+coroutine.wrap(LPIJXRY_fake_script)()
+local function IOOMBI_fake_script() -- TextButton_8.border 
 	local script = Instance.new('LocalScript', TextButton_8)
 
 	local TweenService = game:GetService("TweenService")
@@ -1376,8 +1376,8 @@ local function FMIWKGG_fake_script() -- TextButton_8.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(FMIWKGG_fake_script)()
-local function OVKQ_fake_script() -- TextButton_8.LocalScript 
+coroutine.wrap(IOOMBI_fake_script)()
+local function KAOKG_fake_script() -- TextButton_8.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_8)
 
 	local Players = game:GetService("Players")
@@ -1465,8 +1465,8 @@ local function OVKQ_fake_script() -- TextButton_8.LocalScript
 	end)
 	
 end
-coroutine.wrap(OVKQ_fake_script)()
-local function ARPRSGH_fake_script() -- TextButton_9.border 
+coroutine.wrap(KAOKG_fake_script)()
+local function TNSZ_fake_script() -- TextButton_9.border 
 	local script = Instance.new('LocalScript', TextButton_9)
 
 	local TweenService = game:GetService("TweenService")
@@ -1505,8 +1505,8 @@ local function ARPRSGH_fake_script() -- TextButton_9.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(ARPRSGH_fake_script)()
-local function KBXXBE_fake_script() -- TextButton_9.LocalScript 
+coroutine.wrap(TNSZ_fake_script)()
+local function YRYU_fake_script() -- TextButton_9.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_9)
 
 	local Players = game:GetService("Players")
@@ -1691,8 +1691,8 @@ local function KBXXBE_fake_script() -- TextButton_9.LocalScript
 	end)
 	
 end
-coroutine.wrap(KBXXBE_fake_script)()
-local function FRSEVM_fake_script() -- TextButton_10.border 
+coroutine.wrap(YRYU_fake_script)()
+local function RYXXHO_fake_script() -- TextButton_10.border 
 	local script = Instance.new('LocalScript', TextButton_10)
 
 	local TweenService = game:GetService("TweenService")
@@ -1731,8 +1731,8 @@ local function FRSEVM_fake_script() -- TextButton_10.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(FRSEVM_fake_script)()
-local function BUJBBK_fake_script() -- TextButton_10.LocalScript 
+coroutine.wrap(RYXXHO_fake_script)()
+local function EHDQXX_fake_script() -- TextButton_10.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_10)
 
 	local Players = game:GetService("Players")
@@ -2160,8 +2160,8 @@ local function BUJBBK_fake_script() -- TextButton_10.LocalScript
 		end
 	end)
 end
-coroutine.wrap(BUJBBK_fake_script)()
-local function GKSP_fake_script() -- TextButton_11.border 
+coroutine.wrap(EHDQXX_fake_script)()
+local function USGCYG_fake_script() -- TextButton_11.border 
 	local script = Instance.new('LocalScript', TextButton_11)
 
 	local TweenService = game:GetService("TweenService")
@@ -2200,8 +2200,8 @@ local function GKSP_fake_script() -- TextButton_11.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(GKSP_fake_script)()
-local function YLRWLV_fake_script() -- TextButton_11.LocalScript 
+coroutine.wrap(USGCYG_fake_script)()
+local function MKUUKWP_fake_script() -- TextButton_11.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_11)
 
 	local Players = game:GetService("Players")
@@ -2246,8 +2246,8 @@ local function YLRWLV_fake_script() -- TextButton_11.LocalScript
 	end)
 	
 end
-coroutine.wrap(YLRWLV_fake_script)()
-local function XERAT_fake_script() -- TextButton_12.border 
+coroutine.wrap(MKUUKWP_fake_script)()
+local function PJAND_fake_script() -- TextButton_12.border 
 	local script = Instance.new('LocalScript', TextButton_12)
 
 	local TweenService = game:GetService("TweenService")
@@ -2286,8 +2286,8 @@ local function XERAT_fake_script() -- TextButton_12.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(XERAT_fake_script)()
-local function DWSVNJY_fake_script() -- TextButton_12.LocalScript 
+coroutine.wrap(PJAND_fake_script)()
+local function MHVEBX_fake_script() -- TextButton_12.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_12)
 
 	local Players = game:GetService("Players")
@@ -2479,8 +2479,8 @@ local function DWSVNJY_fake_script() -- TextButton_12.LocalScript
 	end)
 	
 end
-coroutine.wrap(DWSVNJY_fake_script)()
-local function TYYF_fake_script() -- TextButton_13.border 
+coroutine.wrap(MHVEBX_fake_script)()
+local function ZVCJS_fake_script() -- TextButton_13.border 
 	local script = Instance.new('LocalScript', TextButton_13)
 
 	local TweenService = game:GetService("TweenService")
@@ -2519,16 +2519,18 @@ local function TYYF_fake_script() -- TextButton_13.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(TYYF_fake_script)()
-local function WCOYP_fake_script() -- TextButton_13.LocalScript 
+coroutine.wrap(ZVCJS_fake_script)()
+local function MILKEU_fake_script() -- TextButton_13.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_13)
 
+	
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
 	local UserInputService = game:GetService("UserInputService")
 	
 	local player = Players.LocalPlayer
 	local btn = script.Parent
+	
 	local origColor = btn.BackgroundColor3
 	local origText = btn.Text
 	
@@ -2536,7 +2538,7 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 	local isFlipping = false
 	local inputConn
 	
-	-- State variables for mid-air double-flip upgrade
+	-- Double-flip state
 	local currentSpins = 1
 	local currentDuration = 0.55
 	local currentDirection = 1
@@ -2546,28 +2548,26 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 	local lastPressKey = nil
 	local lastPressTime = 0
 	
-	-- =========================================================================
-	-- CUSTOM R15 & R6 FLIP ANIMATION IDS
-	-- =========================================================================
+	-- Animation IDs
 	local CUSTOM_R15_FLIPS = {
-		Backflip  = "rbxassetid://126827392393580", -- R15 Backflip Animation ID
-		Frontflip = "rbxassetid://133531268082448", -- R15 Frontflip Animation ID
+		Backflip = "rbxassetid://126827392393580",
+		Frontflip = "rbxassetid://133531268082448",
 	}
 	
 	local CUSTOM_R6_FLIPS = {
-		Backflip  = "rbxassetid://182724289", -- Classic R6 Crouch tuck animation
-		Frontflip = "rbxassetid://125750702", -- Classic R6 Jump animation
+		Backflip = "rbxassetid://182724289",
+		Frontflip = "rbxassetid://125750702",
 	}
 	
-	local USE_PHYSICS_SPIN = true  -- Keep true to rotate the character 360°/720° in addition to playing the animation
-	local LAUNCH_HEIGHT = 4        -- Studs launched upward for a single flip
-	local DOUBLE_EXTRA_HEIGHT = 3.5 -- Extra upward boost when upgraded to a double flip mid-air
-	local FLIP_DURATION = 0.55     -- Seconds to complete a single flip
-	local DOUBLE_DURATION = 0.85   -- Seconds to complete a double flip
-	local STANDING_SHIFT = 4      -- Studs moved back (E) or forward (Q) when standing still
-	local DOUBLE_TAP_WINDOW = 0.3  -- Seconds to press E/Q a second time to upgrade into a double flip
-	local COOLDOWN = 0.15          -- Extra cooldown after finishing
-	-- =========================================================================
+	-- Settings
+	local USE_PHYSICS_SPIN = true
+	local LAUNCH_HEIGHT = 4
+	local DOUBLE_EXTRA_HEIGHT = 3.5
+	local FLIP_DURATION = 0.55
+	local DOUBLE_DURATION = 0.85
+	local STANDING_SHIFT = 4
+	local DOUBLE_TAP_WINDOW = 0.5
+	local COOLDOWN = 0.15
 	
 	local function setButtonState(isOn)
 		active = isOn
@@ -2580,7 +2580,9 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 			return nil
 		end
 	
-		local animator = hum:FindFirstChildOfClass("Animator") or Instance.new("Animator", hum)
+		local animator = hum:FindFirstChildOfClass("Animator")
+			or Instance.new("Animator", hum)
+	
 		local anim = Instance.new("Animation")
 		anim.AnimationId = animId
 	
@@ -2596,12 +2598,13 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 		return track
 	end
 	
-	local function startFlip(direction) -- direction: 1 = Backflip (E), -1 = Frontflip (Q)
+	local function startFlip(direction)
 		if isFlipping or not active then return end
 	
 		local char = player.Character
 		local root = char and char:FindFirstChild("HumanoidRootPart")
 		local hum = char and char:FindFirstChildOfClass("Humanoid")
+	
 		if not root or not hum or hum.Health <= 0 then return end
 	
 		isFlipping = true
@@ -2610,31 +2613,59 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 		currentDirection = direction
 		currentHum = hum
 	
-		-- 1. Instant upward launch (zero input delay!)
+		-- Upward launch
 		local launchVel = math.sqrt(2 * workspace.Gravity * LAUNCH_HEIGHT)
 		local curVel = root.AssemblyLinearVelocity
-		root.AssemblyLinearVelocity = Vector3.new(curVel.X, launchVel, curVel.Z)
+	
+		root.AssemblyLinearVelocity = Vector3.new(
+			curVel.X,
+			launchVel,
+			curVel.Z
+		)
 	
 		hum:ChangeState(Enum.HumanoidStateType.Jumping)
 		hum.AutoRotate = false
 	
-		-- Determine if standing still so we smoothly shift 2 studs across the flip
-		local isStandingStill = (Vector3.new(curVel.X, 0, curVel.Z).Magnitude < 1.5 and hum.MoveDirection.Magnitude < 0.1)
-		local flatLook = Vector3.new(root.CFrame.LookVector.X, 0, root.CFrame.LookVector.Z)
-		flatLook = (flatLook.Magnitude > 0.001) and flatLook.Unit or Vector3.new(0, 0, -1)
-		local shiftDir = flatLook * ((direction == 1) and -1 or 1) -- -LookVector for E (back), +LookVector for Q (front)
+		-- Standing detection
+		local isStandingStill =
+			Vector3.new(curVel.X, 0, curVel.Z).Magnitude < 1.5
+			and hum.MoveDirection.Magnitude < 0.1
+	
+		local flatLook = Vector3.new(
+			root.CFrame.LookVector.X,
+			0,
+			root.CFrame.LookVector.Z
+		)
+	
+		flatLook = flatLook.Magnitude > 0.001
+			and flatLook.Unit
+			or Vector3.new(0, 0, -1)
+	
+		local shiftDir = flatLook * (direction == 1 and -1 or 1)
 	
 		local rayParams = RaycastParams.new()
 		rayParams.FilterType = Enum.RaycastFilterType.Exclude
-		rayParams.FilterDescendantsInstances = { char }
+		rayParams.FilterDescendantsInstances = {char}
 	
-		-- 2. Play Custom R15 or R6 Flip Animation
-		local flipTable = (hum.RigType == Enum.HumanoidRigType.R15) and CUSTOM_R15_FLIPS or CUSTOM_R6_FLIPS
-		currentChosenId = (direction == 1) and flipTable.Backflip or flipTable.Frontflip
-		currentTrack = playFlipAnim(hum, currentChosenId, currentDuration, currentSpins)
+		-- Select R6 or R15 animation
+		local flipTable =
+			hum.RigType == Enum.HumanoidRigType.R15
+			and CUSTOM_R15_FLIPS
+			or CUSTOM_R6_FLIPS
 	
-		-- 3. Optional 360° / 720° Physics Rotation
+		currentChosenId =
+			direction == 1 and flipTable.Backflip or flipTable.Frontflip
+	
+		currentTrack = playFlipAnim(
+			hum,
+			currentChosenId,
+			currentDuration,
+			currentSpins
+		)
+	
+		-- Physics rotation
 		local att, align
+	
 		if USE_PHYSICS_SPIN then
 			att = Instance.new("Attachment")
 			att.Name = "FlipAttachment"
@@ -2654,24 +2685,38 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 		local elapsed = 0
 	
 		local flipConn
+	
 		flipConn = RunService.Heartbeat:Connect(function(dt)
 			elapsed += dt
-			local alpha = math.clamp(elapsed / currentDuration, 0, 1)
 	
-			-- Smoothly translate 2 studs horizontally if standing still (with wall collision check)
+			local alpha = math.clamp(
+				elapsed / currentDuration,
+				0,
+				1
+			)
+	
+			-- Horizontal movement when standing still
 			if isStandingStill and root.Parent then
 				local stepDist = (STANDING_SHIFT / currentDuration) * dt
-				if not workspace:Raycast(root.Position, shiftDir * (stepDist + 1.2), rayParams) then
+	
+				if not workspace:Raycast(
+					root.Position,
+					shiftDir * (stepDist + 1.2),
+					rayParams
+					) then
 					root.CFrame = root.CFrame + (shiftDir * stepDist)
 				end
 			end
 	
+			-- Smooth physics rotation
 			if USE_PHYSICS_SPIN and align then
 				local eased = alpha < 0.5
 					and 2 * alpha * alpha
 					or 1 - math.pow(-2 * alpha + 2, 2) / 2
 	
-				local angle = direction * (math.pi * 2 * currentSpins) * eased
+				local angle = direction *
+					(math.pi * 2 * currentSpins) * eased
+	
 				align.CFrame = startCFrame * CFrame.Angles(angle, 0, 0)
 			end
 	
@@ -2683,13 +2728,16 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 					currentTrack:Destroy()
 					currentTrack = nil
 				end
+	
 				if align then align:Destroy() end
 				if att then att:Destroy() end
+	
 				if hum and hum.Parent then
 					hum.AutoRotate = true
 				end
 	
 				currentHum = nil
+	
 				task.wait(COOLDOWN)
 				isFlipping = false
 			end
@@ -2702,20 +2750,32 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 		currentSpins = 2
 		currentDuration = DOUBLE_DURATION
 	
-		-- Give an extra mid-air vertical boost so the second rotation clears the floor
+		-- Extra mid-air boost
 		local char = player.Character
 		local root = char and char:FindFirstChild("HumanoidRootPart")
+	
 		if root then
-			local extraVel = math.sqrt(2 * workspace.Gravity * DOUBLE_EXTRA_HEIGHT)
+			local extraVel = math.sqrt(
+				2 * workspace.Gravity * DOUBLE_EXTRA_HEIGHT
+			)
+	
 			local curVel = root.AssemblyLinearVelocity
-			root.AssemblyLinearVelocity = Vector3.new(curVel.X, math.max(curVel.Y, 0) + extraVel, curVel.Z)
+	
+			root.AssemblyLinearVelocity = Vector3.new(
+				curVel.X,
+				math.max(curVel.Y, 0) + extraVel,
+				curVel.Z
+			)
 		end
 	
-		-- Update animation to loop cleanly through both rotations
+		-- Update animation
 		if currentTrack then
 			currentTrack.Looped = true
+	
 			if currentTrack.Length > 0 then
-				currentTrack:AdjustSpeed((currentTrack.Length * 2) / currentDuration)
+				currentTrack:AdjustSpeed(
+					(currentTrack.Length * 2) / currentDuration
+				)
 			end
 		end
 	end
@@ -2732,33 +2792,45 @@ local function WCOYP_fake_script() -- TextButton_13.LocalScript
 		cleanup()
 	
 		if active then
-			inputConn = UserInputService.InputBegan:Connect(function(input, gameProcessed)
-				if gameProcessed or UserInputService:GetFocusedTextBox() then return end
-	
-				local key = input.KeyCode
-				if key ~= Enum.KeyCode.E and key ~= Enum.KeyCode.Q then return end
-	
-				local now = os.clock()
-				local direction = (key == Enum.KeyCode.E) and 1 or -1
-	
-				if isFlipping then
-					-- Second tap on the same key while already flipping -> Upgrade to 720° Double Flip!
-					if key == lastPressKey and (now - lastPressTime) <= DOUBLE_TAP_WINDOW then
-						upgradeToDoubleFlip()
+			inputConn = UserInputService.InputBegan:Connect(
+				function(input, gameProcessed)
+					if gameProcessed
+						or UserInputService:GetFocusedTextBox() then
+						return
 					end
-				else
-					-- First tap -> Launch immediately with zero delay!
-					lastPressKey = key
-					lastPressTime = now
-					startFlip(direction)
+	
+					local key = input.KeyCode
+	
+					if key ~= Enum.KeyCode.E
+						and key ~= Enum.KeyCode.Q then
+						return
+					end
+	
+					local now = os.clock()
+					local direction =
+						key == Enum.KeyCode.E and 1 or -1
+	
+					if isFlipping then
+						-- Double-tap same key for 720°
+						if key == lastPressKey
+							and (now - lastPressTime) <= DOUBLE_TAP_WINDOW then
+	
+							upgradeToDoubleFlip()
+						end
+					else
+						lastPressKey = key
+						lastPressTime = now
+	
+						startFlip(direction)
+					end
 				end
-			end)
+			)
 		end
 	end)
 	
 end
-coroutine.wrap(WCOYP_fake_script)()
-local function FARPTT_fake_script() -- TextButton_14.border 
+coroutine.wrap(MILKEU_fake_script)()
+local function IAYJSHY_fake_script() -- TextButton_14.border 
 	local script = Instance.new('LocalScript', TextButton_14)
 
 	local TweenService = game:GetService("TweenService")
@@ -2797,238 +2869,79 @@ local function FARPTT_fake_script() -- TextButton_14.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(FARPTT_fake_script)()
-local function FMSISCK_fake_script() -- TextButton_14.LocalScript 
+coroutine.wrap(IAYJSHY_fake_script)()
+local function UHDFIEF_fake_script() -- TextButton_14.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_14)
 
+	
+	local button = script.Parent
 	local Players = game:GetService("Players")
-	local RunService = game:GetService("RunService")
 	
 	local player = Players.LocalPlayer
-	local button = script.Parent
+	local baseText = "anim "
 	
-	-- SETTINGS
-	local AnimationId = "rbxassetid://168268306"
-	local FreezeAnimationId = "rbxassetid://72042024"
+	local ANIMATION_ID = "rbxassetid://72042024"
 	
-	local StartTime = 0.32
-	local EndTime = 0.4
-	local FreezeTime = 0.3
-	
-	local SecondFreezeTime = 0.2
-	local SecondAnimationDuration = 0.3
-	local MainFreezeDuration = 0.2
-	
-	local HoldSpeed = 4
-	local UnequipEndSpeed = 3
-	local SmoothReturnTime = 0.1
-	local TransitionTime = 0.2
+	-- R6 timing
+	local START_OFFSET = 0.6
+	local END_OFFSET = 0.65
+	local PLAYBACK_SPEED = 0.65
+	local CHECK_INTERVAL = 0.1
 	
 	local active = false
-	local mode = "off"
-	local connection
-	local mainTrack
-	local secondTrack
-	local phaseStarted = 0
-	local returnStarted = 0
-	local returnFrom = 0
-	local runToken = 0
+	local generation = 0
 	
-	local function stopTracks()
-		if connection then
-			connection:Disconnect()
-			connection = nil
-		end
+	button.Text = baseText .. "[OFF]"
 	
-		if mainTrack then
-			mainTrack:Stop(0.15)
-			mainTrack:Destroy()
-			mainTrack = nil
-		end
+	button.MouseButton1Click:Connect(function()
+		active = not active
+		generation += 1
 	
-		if secondTrack then
-			secondTrack:Stop(0.15)
-			secondTrack:Destroy()
-			secondTrack = nil
-		end
-	end
+		local token = generation
+		button.Text = baseText .. (active and "[ON]" or "[OFF]")
 	
-	local function finish()
-		active = false
-		mode = "off"
-		button.Text = "jerk [OFF]"
-		stopTracks()
-	end
-	
-	local function start()
-		runToken += 1
-		local thisToken = runToken
-	
-		stopTracks()
-	
-		local character = player.Character or player.CharacterAdded:Wait()
-		local humanoid = character:WaitForChild("Humanoid")
-		local animator = humanoid:FindFirstChildOfClass("Animator")
-	
-		if not animator then
-			animator = Instance.new("Animator")
-			animator.Parent = humanoid
-		end
-	
-		local mainAnimation = Instance.new("Animation")
-		mainAnimation.AnimationId = AnimationId
-	
-		local secondAnimation = Instance.new("Animation")
-		secondAnimation.AnimationId = FreezeAnimationId
-	
-		local newMainTrack = animator:LoadAnimation(mainAnimation)
-		local newSecondTrack = animator:LoadAnimation(secondAnimation)
-	
-		newMainTrack.Priority = Enum.AnimationPriority.Action4
-		newSecondTrack.Priority = Enum.AnimationPriority.Action4
-	
-		newMainTrack.Looped = false
-		newSecondTrack.Looped = false
-	
-		newMainTrack:Play(0)
-		newMainTrack.TimePosition = StartTime
-		newMainTrack:AdjustSpeed(HoldSpeed)
-	
-		newSecondTrack:Play(0)
-		newSecondTrack:AdjustSpeed(0)
-		newSecondTrack:AdjustWeight(0, 0)
-	
-		task.wait()
-	
-		newSecondTrack.TimePosition = SecondFreezeTime
-		newSecondTrack:AdjustSpeed(0)
-	
-		if thisToken ~= runToken then
-			newMainTrack:Stop()
-			newSecondTrack:Stop()
+		if not active then
 			return
 		end
 	
-		mainTrack = newMainTrack
-		secondTrack = newSecondTrack
+		task.spawn(function()
+			while active and generation == token do
+				local character = player.Character or player.CharacterAdded:Wait()
+				local humanoid = character:WaitForChild("Humanoid")
 	
-		active = true
-		mode = "loop"
-		button.Text = "jerk [ON]"
+				local animation = Instance.new("Animation")
+				animation.AnimationId = ANIMATION_ID
 	
-		connection = RunService.Heartbeat:Connect(function()
-			if thisToken ~= runToken or not active then
-				return
-			end
+				local track = humanoid:LoadAnimation(animation)
+				track.Priority = Enum.AnimationPriority.Action
+				track.Looped = false
 	
-			if not mainTrack or not secondTrack then
-				finish()
-				return
-			end
+				track:Play()
+				track:AdjustSpeed(PLAYBACK_SPEED)
+				track.TimePosition = START_OFFSET
 	
-			if mode == "loop" then
-				if mainTrack.TimePosition >= EndTime then
-					mode = "returning"
-					returnStarted = os.clock()
-					returnFrom = mainTrack.TimePosition
-					mainTrack:AdjustSpeed(0)
+				while active
+					and generation == token
+					and track.IsPlaying
+					and track.TimePosition < END_OFFSET do
+	
+					task.wait(CHECK_INTERVAL)
 				end
 	
-			elseif mode == "returning" then
-				local alpha = math.clamp(
-					(os.clock() - returnStarted) / SmoothReturnTime,
-					0,
-					1
-				)
+				track:Stop()
+				track:Destroy()
+				animation:Destroy()
 	
-				mainTrack.TimePosition =
-					returnFrom + (StartTime - returnFrom) * alpha
-	
-				if alpha >= 1 then
-					mainTrack.TimePosition = StartTime
-					mainTrack:AdjustSpeed(HoldSpeed)
-					mode = "loop"
-				end
-	
-			elseif mode == "stopping" then
-				-- Show the second animation frozen at 0.23.
-				secondTrack:Play(0)
-				secondTrack.TimePosition = SecondFreezeTime
-				secondTrack:AdjustSpeed(0)
-				secondTrack:AdjustWeight(1, TransitionTime)
-	
-				mainTrack:AdjustSpeed(0)
-				mainTrack:AdjustWeight(0, TransitionTime)
-	
-				phaseStarted = os.clock()
-				mode = "secondFrozen"
-	
-			elseif mode == "secondFrozen" then
-				-- Keep the second animation frozen for 0.8 seconds.
-				secondTrack.TimePosition = SecondFreezeTime
-				secondTrack:AdjustSpeed(0)
-	
-				if os.clock() - phaseStarted >= SecondAnimationDuration then
-					-- Restore the first animation's frozen pose.
-					mainTrack:Play(0)
-					mainTrack.TimePosition = FreezeTime
-					mainTrack:AdjustSpeed(0)
-					mainTrack:AdjustWeight(1, 0)
-	
-					-- Now fade the second animation OUT.
-					secondTrack:AdjustWeight(0, TransitionTime)
-	
-					phaseStarted = os.clock()
-					mode = "mainFrozen"
-				end
-	
-			elseif mode == "mainFrozen" then
-				-- Force the first animation to remain visibly frozen.
-				mainTrack.TimePosition = FreezeTime
-				mainTrack:AdjustSpeed(0)
-				mainTrack:AdjustWeight(1, 0)
-	
-				if os.clock() - phaseStarted >= MainFreezeDuration then
-					secondTrack:Stop(0)
-	
-					mainTrack.TimePosition = FreezeTime
-					mainTrack:AdjustSpeed(UnequipEndSpeed)
-	
-					mode = "finalAnimation"
-				end
-	
-			elseif mode == "finalAnimation" then
-				if not mainTrack.IsPlaying
-					or mainTrack.TimePosition >= mainTrack.Length - 0.03 then
-					finish()
+				if active and generation == token then
+					task.wait()
 				end
 			end
 		end)
-	end
-	
-	button.MouseButton1Click:Connect(function()
-		if not active then
-			start()
-		elseif mode ~= "stopping"
-			and mode ~= "secondFrozen"
-			and mode ~= "mainFrozen"
-			and mode ~= "finalAnimation" then
-	
-			mode = "stopping"
-		end
 	end)
-	
-	player.CharacterAdded:Connect(function()
-		runToken += 1
-		finish()
-	end)
-	
-	button.Text = "jerk [OFF]"
-	
 	
 end
-coroutine.wrap(FMSISCK_fake_script)()
-local function ASYG_fake_script() -- TextButton_15.border 
+coroutine.wrap(UHDFIEF_fake_script)()
+local function TXQCFYX_fake_script() -- TextButton_15.border 
 	local script = Instance.new('LocalScript', TextButton_15)
 
 	local TweenService = game:GetService("TweenService")
@@ -3067,8 +2980,8 @@ local function ASYG_fake_script() -- TextButton_15.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(ASYG_fake_script)()
-local function PRRTVPM_fake_script() -- TextButton_15.LocalScript 
+coroutine.wrap(TXQCFYX_fake_script)()
+local function FOMHT_fake_script() -- TextButton_15.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_15)
 
 	local button = script.Parent
@@ -3141,8 +3054,8 @@ local function PRRTVPM_fake_script() -- TextButton_15.LocalScript
 	end)
 	
 end
-coroutine.wrap(PRRTVPM_fake_script)()
-local function QTKU_fake_script() -- TextButton_16.border 
+coroutine.wrap(FOMHT_fake_script)()
+local function NCZKT_fake_script() -- TextButton_16.border 
 	local script = Instance.new('LocalScript', TextButton_16)
 
 	local TweenService = game:GetService("TweenService")
@@ -3181,8 +3094,8 @@ local function QTKU_fake_script() -- TextButton_16.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(QTKU_fake_script)()
-local function YMBGKU_fake_script() -- TextButton_16.LocalScript 
+coroutine.wrap(NCZKT_fake_script)()
+local function FEOURQS_fake_script() -- TextButton_16.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_16)
 
 	local button = script.Parent
@@ -3257,8 +3170,8 @@ local function YMBGKU_fake_script() -- TextButton_16.LocalScript
 	end)
 	
 end
-coroutine.wrap(YMBGKU_fake_script)()
-local function IBJEVY_fake_script() -- TextLabel.border 
+coroutine.wrap(FEOURQS_fake_script)()
+local function SJMXKVI_fake_script() -- TextLabel.border 
 	local script = Instance.new('LocalScript', TextLabel)
 
 	local TweenService = game:GetService("TweenService")
@@ -3297,8 +3210,8 @@ local function IBJEVY_fake_script() -- TextLabel.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(IBJEVY_fake_script)()
-local function XMOER_fake_script() -- TextButton_17.border 
+coroutine.wrap(SJMXKVI_fake_script)()
+local function NREPAT_fake_script() -- TextButton_17.border 
 	local script = Instance.new('LocalScript', TextButton_17)
 
 	local TweenService = game:GetService("TweenService")
@@ -3381,8 +3294,8 @@ local function XMOER_fake_script() -- TextButton_17.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(XMOER_fake_script)()
-local function UAQSJI_fake_script() -- TextButton_17.LocalScript 
+coroutine.wrap(NREPAT_fake_script)()
+local function UZOF_fake_script() -- TextButton_17.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_17)
 
 	local Players = game:GetService("Players")
@@ -3402,4 +3315,4 @@ local function UAQSJI_fake_script() -- TextButton_17.LocalScript
 	end)
 	
 end
-coroutine.wrap(UAQSJI_fake_script)()
+coroutine.wrap(UZOF_fake_script)()

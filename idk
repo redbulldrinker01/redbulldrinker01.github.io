@@ -70,7 +70,6 @@ ScrollingFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
 ScrollingFrame.BorderSizePixel = 0
 ScrollingFrame.Position = UDim2.new(0, 0, 0.162241891, 0)
 ScrollingFrame.Size = UDim2.new(0, 257, 0, 284)
-ScrollingFrame.CanvasPosition = Vector2.new(0, 500)
 ScrollingFrame.CanvasSize = UDim2.new(0, 0, 5, 0)
 
 UICorner_2.CornerRadius = UDim.new(0, 25)
@@ -80,7 +79,7 @@ TextButton.Parent = ScrollingFrame
 TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
 TextButton.BorderSizePixel = 0
-TextButton.Position = UDim2.new(0.108949415, 0, 0.003539823, 0)
+TextButton.Position = UDim2.new(0.0856031105, 0, 0.003539823, 0)
 TextButton.Size = UDim2.new(0, 200, 0, 50)
 TextButton.Font = Enum.Font.SourceSans
 TextButton.Text = "fly [OFF]"
@@ -291,7 +290,7 @@ TextButton_14.BorderSizePixel = 0
 TextButton_14.Position = UDim2.new(0.108949415, 0, 0.386725634, 0)
 TextButton_14.Size = UDim2.new(0, 200, 0, 50)
 TextButton_14.Font = Enum.Font.SourceSans
-TextButton_14.Text = "jerk [OFF]"
+TextButton_14.Text = "jerk "
 TextButton_14.TextColor3 = Color3.fromRGB(255, 255, 255)
 TextButton_14.TextScaled = true
 TextButton_14.TextSize = 14.000
@@ -367,7 +366,7 @@ UICorner_20.Parent = TextButton_17
 
 -- Scripts:
 
-local function ZBZVEOC_fake_script() -- Frame.border 
+local function KLZVP_fake_script() -- Frame.border 
 	local script = Instance.new('LocalScript', Frame)
 
 	local TweenService = game:GetService("TweenService")
@@ -406,8 +405,8 @@ local function ZBZVEOC_fake_script() -- Frame.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(ZBZVEOC_fake_script)()
-local function XWCAV_fake_script() -- Frame.drag 
+coroutine.wrap(KLZVP_fake_script)()
+local function FPLUUNB_fake_script() -- Frame.drag 
 	local script = Instance.new('LocalScript', Frame)
 
 	local frame = script.Parent
@@ -469,8 +468,8 @@ local function XWCAV_fake_script() -- Frame.drag
 		end
 	end)
 end
-coroutine.wrap(XWCAV_fake_script)()
-local function GBJQHH_fake_script() -- ScrollingFrame.border 
+coroutine.wrap(FPLUUNB_fake_script)()
+local function LZSVW_fake_script() -- ScrollingFrame.border 
 	local script = Instance.new('LocalScript', ScrollingFrame)
 
 	local TweenService = game:GetService("TweenService")
@@ -509,8 +508,8 @@ local function GBJQHH_fake_script() -- ScrollingFrame.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(GBJQHH_fake_script)()
-local function TJIA_fake_script() -- TextButton.border 
+coroutine.wrap(LZSVW_fake_script)()
+local function QMRTDSH_fake_script() -- TextButton.border 
 	local script = Instance.new('LocalScript', TextButton)
 
 	local TweenService = game:GetService("TweenService")
@@ -549,8 +548,8 @@ local function TJIA_fake_script() -- TextButton.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(TJIA_fake_script)()
-local function ENLULPC_fake_script() -- TextButton.LocalScript 
+coroutine.wrap(QMRTDSH_fake_script)()
+local function CFFJNZ_fake_script() -- TextButton.LocalScript 
 	local script = Instance.new('LocalScript', TextButton)
 
 	local Players = game:GetService("Players")
@@ -774,8 +773,8 @@ local function ENLULPC_fake_script() -- TextButton.LocalScript
 	end)
 	
 end
-coroutine.wrap(ENLULPC_fake_script)()
-local function XBVVG_fake_script() -- TextButton_2.border 
+coroutine.wrap(CFFJNZ_fake_script)()
+local function FHDKSD_fake_script() -- TextButton_2.border 
 	local script = Instance.new('LocalScript', TextButton_2)
 
 	local TweenService = game:GetService("TweenService")
@@ -814,8 +813,8 @@ local function XBVVG_fake_script() -- TextButton_2.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(XBVVG_fake_script)()
-local function NNEQUFH_fake_script() -- TextButton_2.LocalScript 
+coroutine.wrap(FHDKSD_fake_script)()
+local function YMLN_fake_script() -- TextButton_2.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_2)
 
 	local Players = game:GetService("Players")
@@ -847,8 +846,8 @@ local function NNEQUFH_fake_script() -- TextButton_2.LocalScript
 	end)
 	
 end
-coroutine.wrap(NNEQUFH_fake_script)()
-local function SXWR_fake_script() -- TextButton_3.border 
+coroutine.wrap(YMLN_fake_script)()
+local function KPUFJFN_fake_script() -- TextButton_3.border 
 	local script = Instance.new('LocalScript', TextButton_3)
 
 	local TweenService = game:GetService("TweenService")
@@ -887,8 +886,8 @@ local function SXWR_fake_script() -- TextButton_3.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(SXWR_fake_script)()
-local function QOOFVIX_fake_script() -- TextButton_3.LocalScript 
+coroutine.wrap(KPUFJFN_fake_script)()
+local function EOVZUQ_fake_script() -- TextButton_3.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_3)
 
 	local Players = game:GetService("Players")
@@ -909,8 +908,8 @@ local function QOOFVIX_fake_script() -- TextButton_3.LocalScript
 	end)
 	
 end
-coroutine.wrap(QOOFVIX_fake_script)()
-local function GMQFAVE_fake_script() -- TextButton_4.border 
+coroutine.wrap(EOVZUQ_fake_script)()
+local function CMWO_fake_script() -- TextButton_4.border 
 	local script = Instance.new('LocalScript', TextButton_4)
 
 	local TweenService = game:GetService("TweenService")
@@ -949,8 +948,8 @@ local function GMQFAVE_fake_script() -- TextButton_4.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(GMQFAVE_fake_script)()
-local function CTRO_fake_script() -- TextButton_4.LocalScript 
+coroutine.wrap(CMWO_fake_script)()
+local function BRPIH_fake_script() -- TextButton_4.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_4)
 
 	local Players = game:GetService("Players")
@@ -978,8 +977,8 @@ local function CTRO_fake_script() -- TextButton_4.LocalScript
 	end)
 	
 end
-coroutine.wrap(CTRO_fake_script)()
-local function JQVGHPT_fake_script() -- TextButton_5.border 
+coroutine.wrap(BRPIH_fake_script)()
+local function OGVIGXR_fake_script() -- TextButton_5.border 
 	local script = Instance.new('LocalScript', TextButton_5)
 
 	local TweenService = game:GetService("TweenService")
@@ -1018,8 +1017,8 @@ local function JQVGHPT_fake_script() -- TextButton_5.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(JQVGHPT_fake_script)()
-local function KTGOG_fake_script() -- TextButton_5.LocalScript 
+coroutine.wrap(OGVIGXR_fake_script)()
+local function TONW_fake_script() -- TextButton_5.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_5)
 
 	local Lighting = game:GetService("Lighting")
@@ -1047,8 +1046,8 @@ local function KTGOG_fake_script() -- TextButton_5.LocalScript
 	end)
 	
 end
-coroutine.wrap(KTGOG_fake_script)()
-local function RXBKWNE_fake_script() -- TextButton_6.border 
+coroutine.wrap(TONW_fake_script)()
+local function HIIO_fake_script() -- TextButton_6.border 
 	local script = Instance.new('LocalScript', TextButton_6)
 
 	local TweenService = game:GetService("TweenService")
@@ -1087,8 +1086,8 @@ local function RXBKWNE_fake_script() -- TextButton_6.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(RXBKWNE_fake_script)()
-local function FAAUSG_fake_script() -- TextButton_6.LocalScript 
+coroutine.wrap(HIIO_fake_script)()
+local function XLWO_fake_script() -- TextButton_6.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_6)
 
 	local Players = game:GetService("Players")
@@ -1119,8 +1118,8 @@ local function FAAUSG_fake_script() -- TextButton_6.LocalScript
 	end)
 	
 end
-coroutine.wrap(FAAUSG_fake_script)()
-local function METMCX_fake_script() -- TextButton_7.border 
+coroutine.wrap(XLWO_fake_script)()
+local function WFXLKXY_fake_script() -- TextButton_7.border 
 	local script = Instance.new('LocalScript', TextButton_7)
 
 	local TweenService = game:GetService("TweenService")
@@ -1159,8 +1158,8 @@ local function METMCX_fake_script() -- TextButton_7.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(METMCX_fake_script)()
-local function HEDQS_fake_script() -- TextButton_7.LocalScript 
+coroutine.wrap(WFXLKXY_fake_script)()
+local function MYHY_fake_script() -- TextButton_7.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_7)
 
 	local Players = game:GetService("Players")
@@ -1377,8 +1376,8 @@ local function HEDQS_fake_script() -- TextButton_7.LocalScript
 	end)
 	
 end
-coroutine.wrap(HEDQS_fake_script)()
-local function PMCS_fake_script() -- TextButton_8.border 
+coroutine.wrap(MYHY_fake_script)()
+local function XPBOO_fake_script() -- TextButton_8.border 
 	local script = Instance.new('LocalScript', TextButton_8)
 
 	local TweenService = game:GetService("TweenService")
@@ -1417,8 +1416,8 @@ local function PMCS_fake_script() -- TextButton_8.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(PMCS_fake_script)()
-local function PAXJ_fake_script() -- TextButton_8.LocalScript 
+coroutine.wrap(XPBOO_fake_script)()
+local function ZOON_fake_script() -- TextButton_8.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_8)
 
 	local Players = game:GetService("Players")
@@ -1506,8 +1505,8 @@ local function PAXJ_fake_script() -- TextButton_8.LocalScript
 	end)
 	
 end
-coroutine.wrap(PAXJ_fake_script)()
-local function JNMKCOI_fake_script() -- TextButton_9.border 
+coroutine.wrap(ZOON_fake_script)()
+local function UYKWII_fake_script() -- TextButton_9.border 
 	local script = Instance.new('LocalScript', TextButton_9)
 
 	local TweenService = game:GetService("TweenService")
@@ -1546,8 +1545,8 @@ local function JNMKCOI_fake_script() -- TextButton_9.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(JNMKCOI_fake_script)()
-local function BDYV_fake_script() -- TextButton_9.LocalScript 
+coroutine.wrap(UYKWII_fake_script)()
+local function PJCHCGK_fake_script() -- TextButton_9.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_9)
 
 	local Players = game:GetService("Players")
@@ -1732,8 +1731,8 @@ local function BDYV_fake_script() -- TextButton_9.LocalScript
 	end)
 	
 end
-coroutine.wrap(BDYV_fake_script)()
-local function CHDB_fake_script() -- TextButton_10.border 
+coroutine.wrap(PJCHCGK_fake_script)()
+local function EPMMC_fake_script() -- TextButton_10.border 
 	local script = Instance.new('LocalScript', TextButton_10)
 
 	local TweenService = game:GetService("TweenService")
@@ -1772,8 +1771,8 @@ local function CHDB_fake_script() -- TextButton_10.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(CHDB_fake_script)()
-local function ZJWFM_fake_script() -- TextButton_10.LocalScript 
+coroutine.wrap(EPMMC_fake_script)()
+local function JRVDKCU_fake_script() -- TextButton_10.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_10)
 
 	local Players = game:GetService("Players")
@@ -2201,8 +2200,8 @@ local function ZJWFM_fake_script() -- TextButton_10.LocalScript
 		end
 	end)
 end
-coroutine.wrap(ZJWFM_fake_script)()
-local function WPEWSG_fake_script() -- TextButton_11.border 
+coroutine.wrap(JRVDKCU_fake_script)()
+local function EZNS_fake_script() -- TextButton_11.border 
 	local script = Instance.new('LocalScript', TextButton_11)
 
 	local TweenService = game:GetService("TweenService")
@@ -2241,8 +2240,8 @@ local function WPEWSG_fake_script() -- TextButton_11.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(WPEWSG_fake_script)()
-local function PCQZKAU_fake_script() -- TextButton_11.LocalScript 
+coroutine.wrap(EZNS_fake_script)()
+local function TKWY_fake_script() -- TextButton_11.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_11)
 
 	local Players = game:GetService("Players")
@@ -2287,8 +2286,8 @@ local function PCQZKAU_fake_script() -- TextButton_11.LocalScript
 	end)
 	
 end
-coroutine.wrap(PCQZKAU_fake_script)()
-local function DSFFM_fake_script() -- TextButton_12.border 
+coroutine.wrap(TKWY_fake_script)()
+local function OZMDD_fake_script() -- TextButton_12.border 
 	local script = Instance.new('LocalScript', TextButton_12)
 
 	local TweenService = game:GetService("TweenService")
@@ -2327,8 +2326,8 @@ local function DSFFM_fake_script() -- TextButton_12.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(DSFFM_fake_script)()
-local function DVFH_fake_script() -- TextButton_12.LocalScript 
+coroutine.wrap(OZMDD_fake_script)()
+local function QZNR_fake_script() -- TextButton_12.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_12)
 
 	local Players = game:GetService("Players")
@@ -2520,8 +2519,8 @@ local function DVFH_fake_script() -- TextButton_12.LocalScript
 	end)
 	
 end
-coroutine.wrap(DVFH_fake_script)()
-local function KVHVY_fake_script() -- TextButton_12.LocalScript 
+coroutine.wrap(QZNR_fake_script)()
+local function OKAI_fake_script() -- TextButton_12.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_12)
 
 	local Players = game:GetService("Players")
@@ -2588,8 +2587,8 @@ local function KVHVY_fake_script() -- TextButton_12.LocalScript
 	end
 	player.CharacterAdded:Connect(onCharacterAdded)
 end
-coroutine.wrap(KVHVY_fake_script)()
-local function CAQSTJW_fake_script() -- TextButton_13.border 
+coroutine.wrap(OKAI_fake_script)()
+local function WBYTM_fake_script() -- TextButton_13.border 
 	local script = Instance.new('LocalScript', TextButton_13)
 
 	local TweenService = game:GetService("TweenService")
@@ -2628,8 +2627,8 @@ local function CAQSTJW_fake_script() -- TextButton_13.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(CAQSTJW_fake_script)()
-local function OVVY_fake_script() -- TextButton_13.LocalScript 
+coroutine.wrap(WBYTM_fake_script)()
+local function DJLXDL_fake_script() -- TextButton_13.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_13)
 
 	
@@ -2938,8 +2937,8 @@ local function OVVY_fake_script() -- TextButton_13.LocalScript
 	end)
 	
 end
-coroutine.wrap(OVVY_fake_script)()
-local function LKZXX_fake_script() -- TextButton_14.border 
+coroutine.wrap(DJLXDL_fake_script)()
+local function YRBZ_fake_script() -- TextButton_14.border 
 	local script = Instance.new('LocalScript', TextButton_14)
 
 	local TweenService = game:GetService("TweenService")
@@ -2978,82 +2977,109 @@ local function LKZXX_fake_script() -- TextButton_14.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(LKZXX_fake_script)()
-local function QJHMO_fake_script() -- TextButton_14.LocalScript 
+coroutine.wrap(YRBZ_fake_script)()
+local function IXSQX_fake_script() -- TextButton_14.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_14)
 
 	local button = script.Parent
-	local Players = game:GetService("Players")
 	
-	local player = Players.LocalPlayer
-	local baseText = "jerk "
+	-- SETTINGS
+	local ANIMATION_ID = "rbxassetid://168268306"
 	
-	local ANIMATION_ID = "rbxassetid://72042024"
+	local START_OFFSET = 0.33
+	local END_OFFSET = 0.42
 	
-	-- R6 timing
-	local START_OFFSET = 0.6
-	local END_OFFSET = 0.65
-	local PLAYBACK_SPEED = 0.65
-	local CHECK_INTERVAL = 0.1
+	local ANIMATION_SPEED = 1.3
 	
-	local active = false
-	local generation = 0
+	-- COLORS
+	local OFF_COLOR = Color3.fromRGB(0, 0, 0)
+	local ON_COLOR = Color3.fromRGB(30, 30, 30)
 	
-	local defaultColor = button.BackgroundColor3
-	local activeColor = Color3.fromRGB(30, 30, 30)
+	-- STATE
+	local enabled = false
+	local track
+	local connection
 	
-	button.Text = baseText .. "[OFF]"
+	local character
+	local humanoid
 	
-	button.MouseButton1Click:Connect(function()
-		active = not active
-		generation += 1
+	local defaultText = button.Text
 	
-		local token = generation
-		button.Text = baseText .. (active and "[ON]" or "[OFF]")
-		button.BackgroundColor3 = active and activeColor or defaultColor
+	button.BackgroundColor3 = OFF_COLOR
+	button.Text = defaultText .. " [OFF]"
 	
-		if not active then
-			return
+	local function stopAnimation()
+		if connection then
+			connection:Disconnect()
+			connection = nil
 		end
 	
-		task.spawn(function()
-			while active and generation == token do
-				local character = player.Character or player.CharacterAdded:Wait()
-				local humanoid = character:WaitForChild("Humanoid")
+		if track then
+			track:Stop(0.05)
+			track:Destroy()
+			track = nil
+		end
+	end
 	
-				local animation = Instance.new("Animation")
-				animation.AnimationId = ANIMATION_ID
+	local function startAnimation()
+		character = game.Players.LocalPlayer.Character
+		if not character then return end
 	
-				local track = humanoid:LoadAnimation(animation)
-				track.Priority = Enum.AnimationPriority.Action
-				track.Looped = false
+		humanoid = character:FindFirstChildOfClass("Humanoid")
+		if not humanoid then return end
 	
-				track:Play()
-				track:AdjustSpeed(PLAYBACK_SPEED)
+		local animator = humanoid:FindFirstChildOfClass("Animator")
+	
+		if not animator then
+			animator = Instance.new("Animator")
+			animator.Parent = humanoid
+		end
+	
+		local animation = Instance.new("Animation")
+		animation.AnimationId = ANIMATION_ID
+	
+		track = animator:LoadAnimation(animation)
+		track.Looped = false
+		track:Play(0.05, 1, ANIMATION_SPEED)
+	
+		local forward = true
+	
+		connection = game:GetService("RunService").Heartbeat:Connect(function()
+			if not enabled or not track then return end
+	
+			local position = track.TimePosition
+	
+			if forward and position >= END_OFFSET then
+				forward = false
+				track.TimePosition = END_OFFSET
+				track:AdjustSpeed(-ANIMATION_SPEED)
+	
+			elseif not forward and position <= START_OFFSET then
+				forward = true
 				track.TimePosition = START_OFFSET
-	
-				while active
-					and generation == token
-					and track.IsPlaying
-					and track.TimePosition < END_OFFSET do
-	
-					task.wait(CHECK_INTERVAL)
-				end
-	
-				track:Stop()
-				track:Destroy()
-				animation:Destroy()
-	
-				if active and generation == token then
-					task.wait()
-				end
+				track:AdjustSpeed(ANIMATION_SPEED)
 			end
 		end)
-	end)
 	
+		track.TimePosition = START_OFFSET
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		enabled = not enabled
+	
+		if enabled then
+			button.Text = defaultText .. " [ON]"
+			button.BackgroundColor3 = ON_COLOR
+			startAnimation()
+		else
+			button.Text = defaultText .. " [OFF]"
+			button.BackgroundColor3 = OFF_COLOR
+			stopAnimation()
+		end
+	end)
 end
-coroutine.wrap(QJHMO_fake_script)()
-local function RYGEX_fake_script() -- TextButton_15.border 
+coroutine.wrap(IXSQX_fake_script)()
+local function WPGQDZI_fake_script() -- TextButton_15.border 
 	local script = Instance.new('LocalScript', TextButton_15)
 
 	local TweenService = game:GetService("TweenService")
@@ -3092,8 +3118,8 @@ local function RYGEX_fake_script() -- TextButton_15.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(RYGEX_fake_script)()
-local function NBLV_fake_script() -- TextButton_15.LocalScript 
+coroutine.wrap(WPGQDZI_fake_script)()
+local function OIVX_fake_script() -- TextButton_15.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_15)
 
 	local button = script.Parent
@@ -3166,8 +3192,8 @@ local function NBLV_fake_script() -- TextButton_15.LocalScript
 	end)
 	
 end
-coroutine.wrap(NBLV_fake_script)()
-local function OMNBBTI_fake_script() -- TextButton_16.border 
+coroutine.wrap(OIVX_fake_script)()
+local function FHKNF_fake_script() -- TextButton_16.border 
 	local script = Instance.new('LocalScript', TextButton_16)
 
 	local TweenService = game:GetService("TweenService")
@@ -3206,8 +3232,8 @@ local function OMNBBTI_fake_script() -- TextButton_16.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(OMNBBTI_fake_script)()
-local function HRCRBM_fake_script() -- TextButton_16.LocalScript 
+coroutine.wrap(FHKNF_fake_script)()
+local function RMFVUG_fake_script() -- TextButton_16.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_16)
 
 	local button = script.Parent
@@ -3282,8 +3308,8 @@ local function HRCRBM_fake_script() -- TextButton_16.LocalScript
 	end)
 	
 end
-coroutine.wrap(HRCRBM_fake_script)()
-local function DZSDFXG_fake_script() -- TextLabel.border 
+coroutine.wrap(RMFVUG_fake_script)()
+local function EBGGF_fake_script() -- TextLabel.border 
 	local script = Instance.new('LocalScript', TextLabel)
 
 	local TweenService = game:GetService("TweenService")
@@ -3322,8 +3348,8 @@ local function DZSDFXG_fake_script() -- TextLabel.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(DZSDFXG_fake_script)()
-local function TTCVB_fake_script() -- TextButton_17.border 
+coroutine.wrap(EBGGF_fake_script)()
+local function BSLAP_fake_script() -- TextButton_17.border 
 	local script = Instance.new('LocalScript', TextButton_17)
 
 	local TweenService = game:GetService("TweenService")
@@ -3406,8 +3432,8 @@ local function TTCVB_fake_script() -- TextButton_17.border
 	colorTween:Play()
 	
 end
-coroutine.wrap(TTCVB_fake_script)()
-local function RUCDFIO_fake_script() -- TextButton_17.LocalScript 
+coroutine.wrap(BSLAP_fake_script)()
+local function SVGNFD_fake_script() -- TextButton_17.LocalScript 
 	local script = Instance.new('LocalScript', TextButton_17)
 
 	local Players = game:GetService("Players")
@@ -3427,4 +3453,4 @@ local function RUCDFIO_fake_script() -- TextButton_17.LocalScript
 	end)
 	
 end
-coroutine.wrap(RUCDFIO_fake_script)()
+coroutine.wrap(SVGNFD_fake_script)()

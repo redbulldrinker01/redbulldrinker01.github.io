@@ -594,8 +594,8 @@ local function THGLLNV_fake_script() -- TextButton.LocalScript
 	local LocalPlayer = Players.LocalPlayer
 	local flyButton = script.Parent
 	
-	local IDLE_ANIM_ID = "rbxassetid://YOUR_IDLE_ANIM_ID" -- Replace with valid R15 Idle ID
-	local MOVE_ANIM_ID = "rbxassetid://YOUR_MOVE_ANIM_ID" -- Replace with valid R15 Move ID
+	local IDLE_ANIM_ID = "rbxassetid://74775071938710" -- Replace with valid R15 Idle ID
+	local MOVE_ANIM_ID = "rbxassetid://115250948577308" -- Replace with valid R15 Move ID
 	
 	local speed = 75
 	local TURN_SMOOTHNESS = 23
